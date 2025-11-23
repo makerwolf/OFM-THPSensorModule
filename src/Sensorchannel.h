@@ -17,7 +17,7 @@
 #define HumKODPT        (THP_SensorHumiditySend_==5?Dpt(5,1):Dpt(9,7))
 #define AbsHumKODPT     Dpt(9,29)
 #define DewPointKODPT   Dpt(9,1)
-#define PressKODPT      Dpt(9,6)
+#define PressKODPT      Dpt(14,58) // Pressure in hPa
 
 
 class Sensorchannel : public OpenKNX::Channel
