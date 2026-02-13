@@ -48,6 +48,13 @@
                   <Enumeration Text="DPT 9.007 (2 Byte, Fließkommawert)" Value="9" Id="%AID%_PT-DptSelect_EN-9" />
                 </TypeRestriction>
               </ParameterType>
+              
+              <ParameterType Id="%AID%_PT-PressDptSelect" Name="PressDptSelect">
+                <TypeRestriction Base="Value" SizeInBit="1">
+                  <Enumeration Text="DPT 9.006 (2 Byte, Fließkommawert)" Value="0" Id="%ENID%" />
+                  <Enumeration Text="DPT 14.058 (4 Byte, Fließkommawert)" Value="1" Id="%ENID%" />
+                </TypeRestriction>
+              </ParameterType>
               <ParameterType Id="%AID%_PT-SendCycleSelection" Name="SendCycleSelection">
                 <TypeRestriction Base="Value" SizeInBit="8">
                   <Enumeration Text="nicht senden" Value="0" Id="%AID%_PT-SendCycleSelection_EN-0" />
